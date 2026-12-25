@@ -1,0 +1,32 @@
+Proteus 工程版本转换助手 2.2   文件级测试    2026-12-25 14:58
+每个目标接收其余六版的输入和一份同版文件。反向调用程序转回源版本，核对 XML 与原理图版本、数据库格式、图表及编码声明。逐项比对往返前后 ROOT.DSN、ROOT.CDB、PWRRAILS.DAT 和存在的空 GRAPHS.DAT 的 SHA-256。
+样本依次为自动感应门、PCF8574 LCD、电池测量仪、TMC2208 原理图、交通灯、STM32 示例、智能台灯。
+8.14 的测试输入取自 TMC2208 工程的五个原理图相关文件，在独立测试目录封装。完整含 PCB 的工程另做拦截测试。
+仅测试工程文件，未在各版本 Proteus 中打开或仿真。ZIP 压缩方式、整份 XML 和本地文字显示不属于字节比对范围。
+通过   8.11 → 8.12、8.13、8.14、8.15、8.16、8.17   共六个目标，分别转回源版本。
+通过   8.12 → 8.11、8.13、8.14、8.15、8.16、8.17   共六个目标，分别转回源版本。
+通过   8.13 → 8.11、8.12、8.14、8.15、8.16、8.17   共六个目标，分别转回源版本。
+通过   8.14 → 8.11、8.12、8.13、8.15、8.16、8.17   共六个目标，分别转回源版本。
+通过   8.15 → 8.11、8.12、8.13、8.14、8.16、8.17   共六个目标，分别转回源版本。
+通过   8.16 → 8.11、8.12、8.13、8.14、8.15、8.17   共六个目标，分别转回源版本。
+通过   8.17 → 8.11、8.12、8.13、8.14、8.15、8.16   共六个目标，分别转回源版本。
+通过   42 个方向和对应的 42 次回转，7 个同版跳过，84 份备份与源文件一致。
+通过   拦截包含 PCB、嵌入固件、复杂图纸和非空图表的四份工程，均未发布副本。
+通过   将 8.15 图框原理图、8.16 的 Windows-65001 样本、LED 点阵和项目八电源分别转到 8.14。
+通过   8.15 的 843 格式读取分支通过构造样本测试。XML 与 DSN 格式号不一致时被拒绝。原生 843 工程带嵌入固件，未直接转换。
+通过   控件测试切换七个目标，49 种升版、降版与同版预览符合预期。未进行全部按钮的端到端测试。
+
+用于核对格式的公开资料及样本
+8.12   https://github.com/vanpttv/PIC-16f887-communicates-with-LCD-via-I2C/blob/main/PCF8574_LCD.pdsprj
+8.14   https://www.labcenter.com/whatsnew/v8-14/
+8.14   https://www.labcenter.com/blog/sim-active-filters/
+8.14   https://github.com/Tuma2k/A4988/blob/main/A4988%20driver/TMC2208.pdsprj
+8.15   https://github.com/ashvnv/8051-tetris-game/blob/main/Proteus/Display.pdsprj
+8.15   https://github.com/Yenchih-coder/stm32-embedded-course
+8.15   https://github.com/starlitme/Temperature_Alarm_System
+8.16   https://github.com/lpcarmir/cpp-program-for-STM32/blob/main/sim.pdsprj
+8.16   https://github.com/OrcunK1667/4-Bit-Adder-7-Segment/blob/main/4bit-toplayici-7segment.pdsprj
+之前版本参考的开源资料
+https://github.com/zgxaxdd/proteus-811-automation
+https://github.com/Fretzzz/proteus-mcp
+软件独立实现。便携包只含转换工具、源码和说明报告，不附带第三方工程或用户工程。

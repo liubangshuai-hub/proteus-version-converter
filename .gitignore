@@ -1,0 +1,15 @@
+build/
+bin/
+obj/
+.vs/
+*.exe
+*.pdb
+*.pdsprj
+*.pdsprj.*
+*.hex
+*.DSN
+*.CDB
+*.LYT
+Proteus??/
+*.zip
+!downloads/Proteus-Version-Converter-v2.2.zip
